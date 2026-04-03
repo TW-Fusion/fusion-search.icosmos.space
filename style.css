@@ -164,6 +164,25 @@ body::before {
   opacity: 0.9;
 }
 
+.lang-toggle {
+  padding: 6px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text-dim);
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s, color 0.2s;
+}
+
+.lang-toggle:hover {
+  border-color: var(--accent-border);
+  color: var(--accent-soft);
+  background: var(--accent-glow);
+}
+
 .mobile-toggle {
   display: none;
   flex-direction: column;
@@ -1078,6 +1097,11 @@ td.highlight-col {
     border-bottom: 1px solid var(--border);
     padding: 20px 24px;
     gap: 16px;
+  }
+
+  .lang-toggle {
+    width: 100%;
+    text-align: center;
   }
 
   .hero {
