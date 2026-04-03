@@ -15,10 +15,10 @@
   --text-dim: #a1a1aa;
   --text-muted: #71717a;
 
-  --accent: #f97316;
-  --accent-soft: #fb923c;
-  --accent-glow: rgba(249, 115, 22, 0.15);
-  --accent-border: rgba(249, 115, 22, 0.3);
+  --accent: #fc0303;
+  --accent-soft: #f87171;
+  --accent-glow: rgba(239, 68, 68, 0.15);
+  --accent-border: rgba(239, 68, 68, 0.3);
 
   --green: #4ade80;
   --red: #f87171;
@@ -282,7 +282,7 @@ body::before {
 }
 
 .btn-primary:hover {
-  background: #ea6c10;
+  background: #f90202;
   transform: translateY(-1px);
 }
 
