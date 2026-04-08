@@ -23,7 +23,7 @@
 
       // Hero
       hero_badge: '开源 &middot; MIT 许可证',
-      hero_title: '别再租用你的搜索了。',
+      hero_title: '别再租用收费搜索了',
       hero_sub: 'FusionSearch 是一个你真正拥有的开源 Web 搜索和内容提取 API。兼容 Tavily。30 秒内部署 Docker。永远零 API 费用。',
       hero_cta_docker: 'docker compose up',
       hero_cta_github: '在 GitHub 上查看',
@@ -37,7 +37,7 @@
       trust_compatible: 'Tavily 兼容',
 
       // Problem
-      problem_title: '每个 AI 代理都需要网络搜索。<br><span class="text-accent">为什么要租用？</span>',
+      problem_title: '每个 AI 代理都需要网络搜索<br><span class="text-accent">为什么要租用？</span>',
       problem_api_bills_title: 'API 费用快速累积',
       problem_api_bills_desc: 'Tavily 按搜索收费。扩展你的代理规模，看着成本爆炸。FusionSearch 每次查询零成本。',
       problem_data_title: '你的数据，他们的服务器',
@@ -46,14 +46,14 @@
       problem_rate_limits_desc: '任务中途碰到速率限制，你的 AI 代理就会停滞。你的服务器，你的规则，没有限制。',
 
       // Swap
-      swap_title: '已经在使用 Tavily？<br><span class="text-accent">只需改一行。</span>',
+      swap_title: '已经在使用 Tavily？<br><span class="text-accent">只需改一行</span>',
       swap_sub: 'FusionSearch 是 Tavily 的直接替代品。相同的 API 格式，相同的响应格式。只需更改 URL。',
       swap_label_before: '之前',
       swap_label_after: '之后',
       swap_note: '就这样。你现有的代码、现有的代理——它们都能正常工作。',
 
       // How it works
-      hiw_title: '三步即可运行。',
+      hiw_title: '三步即可运行',
       hiw_step1_title: '部署',
       hiw_step1_desc: '三个服务自动启动：API、SearXNG 和 Redis。',
       hiw_step2_title: '搜索',
@@ -62,7 +62,7 @@
       hiw_step3_desc: '获取完整的页面内容提取和带引用来源的 AI 生成回答。',
 
       // Features
-      features_title: '你需要的一切。<br><span class="text-muted">没有多余的。</span>',
+      features_title: '你需要的一切<br><span class="text-muted">没有多余的</span>',
       feat_search_engines_title: '70+ 搜索引擎',
       feat_search_engines_desc: 'SearXNG 聚合来自 Google、Bing、DuckDuckGo 等 70 多个搜索引擎的结果。SearXNG 不可用时自动回退到 DuckDuckGo。',
       feat_extraction_title: '内容提取',
@@ -83,7 +83,7 @@
       feat_tool_schema_desc: '<code>GET /tool-schema</code> 返回 OpenAI 函数调用定义。一次调用即可将 FusionSearch 注册为任何 LLM 的工具。',
 
       // Architecture
-      arch_title: '各组件如何协作。',
+      arch_title: '各组件如何协作',
       arch_app_title: '你的应用 / AI 代理',
       arch_app_desc: '任何 HTTP 客户端',
       arch_api_title: 'FusionSearch API',
@@ -117,20 +117,20 @@
       compare_free: '免费',
 
       // AI section
-      ai_title: 'AI 回答，由你的 LLM 驱动。',
+      ai_title: 'AI 回答，由你的 LLM 驱动',
       ai_sub: '接入 Ollama 实现免费本地推理，或使用 OpenAI、Groq、Together AI——任何 OpenAI 兼容端点。你提供 LLM，FusionSearch 完成其余工作。',
       ai_response_label: 'include_answer: true 时的响应',
       ai_config_title: '在 config.yaml 中配置',
       ai_note: 'AI 回答是可选的。禁用或不可用时，搜索结果仍正常返回，<code>answer: null</code>。始终优雅降级。',
 
       // Quickstart
-      qs_title: '30 秒内部署。',
-      qs_sub: '认真的。一条命令。',
+      qs_title: '30 秒内部署',
+      qs_sub: '认真的，一条命令',
       qs_star: 'Star on GitHub',
       qs_docs: '阅读文档',
 
       // Footer
-      footer_desc: '开源 Web 搜索 API。基于 FastAPI、SearXNG 和 Redis 构建。',
+      footer_desc: '开源 Web 搜索 API,基于 FastAPI、SearXNG 和 Redis 构建。',
       footer_github: 'GitHub',
       footer_docs: '文档',
       footer_issues: '问题反馈',
