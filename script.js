@@ -23,7 +23,7 @@
 
       // Hero
       hero_badge: '开源 &middot; MIT 许可证',
-      hero_title: '别再租用收费搜索了',
+      hero_title: '别再用收费搜索API了！',
       hero_sub: 'FusionSearch 是一个你真正拥有的开源 Web 搜索和内容提取 API。兼容 Tavily。30 秒内部署 Docker。永远零 API 费用。',
       hero_cta_docker: 'docker compose up',
       hero_cta_github: '在 GitHub 上查看',
